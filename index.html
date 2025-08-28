@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Усиление королевской власти в Англии. Абсолютизм</title>
+    <link rel="shortcut icon" href="img/ico.png" type="images/png">
+    <style>
+        :root{
+          --bg: #0f1b2b;        /* фон страницы */
+          --card: #13243a;      /* фон карточек/контейнера */
+          --text: #eaf0f8;      /* основной текст */
+          --muted: #b7c3d6;     /* подписи/вторичный текст */
+          --gold: #d4af37;      /* акцент */
+          --shadow: 0 8px 22px rgba(0,0,0,.35);
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('./img/Bg.png') no-repeat center/cover fixed; /* как в первом шаблоне */
+            background-color: var(--bg);
+            color: var(--text);
+        }
+
+        header {
+            background-color: var(--bg);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(212,175,55,.35); /* лёгкий золотой акцент */
+        }
+
+        .btn{
+            padding: 10px 14px;
+            background-color: transparent;
+            border-radius: 6px;
+            border: 1px solid var(--gold);
+            color: var(--text);
+            cursor: pointer;
+            transition: .2s ease;
+            margin-left: 30px;
+        }
+        .btn:hover{ background: rgba(212,175,55,.1); transform: translateY(-1px); }
+
+        .word{ color: var(--gold); text-decoration: none; }
+        .tube{ width: 100%; }
+
+        header img {
+            width: 65px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+
+        header h1 {
+            display: inline-block;
+            font-size: 24px;
+            margin: 0;
+        }
+
+        .videos{ width: 100%; border-radius: 5px; }
+
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            animation: slideIn 1s ease-in-out;
+        }
+
+        p{ font-size: 18px; color: var(--text); }
+
+        h2 {
+            color: #fff;
+            margin-top: 20px;
+            font-size: 25px;
+            position: relative;
+        }
+        /* тонкая золотая полоса под h2 — как в первом шаблоне */
+        h2::after{
+            content:"";
+            display:block;
+            height:3px;
+            width:84px;
+            margin-top:8px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            border-radius:999px;
+        }
+
+        ul { margin-left: 20px; font-size: 18px; color: var(--text); }
+        ul li { margin-bottom: 10px; }
+
+        .image-container { text-align: center; margin: 20px 0; }
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 6px 16px rgba(0,0,0,.35);
+        }
+        .image-container img:hover { transform: scale(1.04); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); }
+        .image-container .caption { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+        .fade-in { animation: fadeIn 2s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes slideIn { from { transform: translateY(50px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: var(--bg);
+            color: #fff;
+            margin-top: 20px;
+            border-top: 1px solid rgba(212,175,55,.35);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./img/LOGO.png" alt="Логотип" title="Логотип">
+        <h1>1.6. Усиление королевской власти в Англии. Абсолютизм</h1>
+        
+    </header>
+
+    <div class="container">
+<section class="timeline-item fade-in">
+  <h2>Усиление королевской власти в Англии</h2>
+  <div class="image-container fade-in">
+    <img src="./img/K0.png" alt="Усиление королевской власти" title="Генрих VIII и Елизавета I">
+    <div class="caption">XVI век: подчинение церкви короне и рост морской мощи</div>
+  </div>
+  <p>В XVI веке Англия переживала рост торговли и промышленности, что способствовало укреплению центральной власти. Генрих VIII подчинил себе церковь, разорвав отношения с Папой Римским. При Елизавете I Англия стала сильнейшей морской державой и расширила торговлю по всему миру.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Англия накануне революции</h2>
+  <div class="image-container fade-in">
+    <img src="img/K1.png" alt="Династия Стюартов" title="Династия Стюартов">
+    <div class="caption">Напряжение между короной и обществом нарастает</div>
+  </div>
+  <p>В XVII веке усилился разрыв между абсолютной властью королей и буржуазными слоями общества. Развитие капитализма, формирование среднего класса (особенно пуритан), бурный рост торговли и появления колоний привели к противоречиям между монархией и парламентом.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Причины и начало революции</h2>
+  <div class="image-container fade-in">
+    <img src="img/K2.png" alt="Английский парламент" title="Английский парламент">
+    <div class="caption">1640: созыв Долгого парламента</div>
+  </div>
+  <p>Короли династии Стюартов стремились к абсолютной власти и игнорировали парламент. Это вызвало протест буржуазии и нового дворянства. В 1640 году был созван Долгий парламент, который начал реформы и ограничение власти короля Карла I. Началась буржуазная революция.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Гражданская война и казнь короля</h2>
+  <div class="image-container fade-in">
+    <img src="img/K3.png" alt="Английская гражданская война" title="Английская гражданская война">
+    <div class="caption">1642–1648: победа «круглоголовых»</div>
+  </div>
+  <p>В 1642–1648 гг. в Англии шла гражданская война. Сторонники парламента, во главе с Оливером Кромвелем, победили роялистов. В 1649 году Карл I был казнён, и Англия была провозглашена республикой. Это стало беспрецедентным шагом в истории Европы.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Протекторат Кромвеля</h2>
+  <div class="image-container fade-in">
+    <img src="img/K4.png" alt="Оливер Кромвель" title="Оливер Кромвель">
+    <div class="caption">Армия и флот как опора режима</div>
+  </div>
+  <p>Оливер Кромвель установил военную диктатуру — протекторат. Он распустил парламент, покорил Шотландию и Ирландию, усилил армию и флот. После его смерти в 1660 году монархия была восстановлена, но при ограничениях со стороны парламента.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Славная революция и конституционная монархия</h2>
+  <div class="image-container fade-in">
+    <img src="img/K5.png" alt="Славная революция" title="Славная революция">
+    <div class="caption">1688–1689: «Билль о правах»</div>
+  </div>
+  <p>В 1688 году «Славная революция» привела к свержению Якова II. На трон был приглашён Вильгельм Оранский. В 1689 году была принята «Билль о правах», ограничивший власть монарха и укрепивший парламент. Установилась конституционная монархия.</p>
+</section>
+
+<section class="timeline-item fade-in">
+  <h2>Итоги революций в Англии</h2>
+  <div class="image-container fade-in">
+    <img src="img/K6.png" alt="Билль о правах 1689 года" title="Билль о правах 1689 года">
+    <div class="caption">Новая политическая система Европы</div>
+  </div>
+  <ul>
+    <li>✔️ Падение абсолютизма</li>
+    <li>✔️ Установление республики и позже — конституционной монархии</li>
+    <li>✔️ Рост влияния парламента</li>
+    <li>✔️ Расширение гражданских прав и свобод</li>
+    <li>✔️ Усиление буржуазии и развитие капитализма</li>
+  </ul>
+</section>
+</div>
+
+    <footer>
+        &copy; 2025–2026 Блочный проект GPT/Leader — Усиление королевской власти в Англии. Абсолютизм
+    </footer>
+</body>
+</html>
+
